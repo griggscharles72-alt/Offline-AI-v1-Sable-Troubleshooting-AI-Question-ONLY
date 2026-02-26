@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "bytes": 1574,
+      "path": "README.md",
+      "sha256": "0fdd8d4969f3758adb2d1c60842a82bad19ff3452a61fcdf07000d7d7b6767f0"
+    },
+    {
+      "bytes": 2193,
+      "path": "brain.py",
+      "sha256": "596881dafb2e991fb4ff7320808e26dbb6c7c3a56646646466c4572b38209d9a"
+    },
+    {
+      "bytes": 5601,
+      "path": "brainchat.py",
+      "sha256": "ff8978b89f60cadd5904b4b5b5103210cef9ead87f178f655fd7b85ea25e7515"
+    },
+    {
+      "bytes": 777,
+      "path": "config.py",
+      "sha256": "8046e8c8036ad7762e9af70a10594536bed012d79a0885aed270185d7f31462b"
+    },
+    {
+      "bytes": 0,
+      "path": "data/.keep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 712,
+      "path": "memory.py",
+      "sha256": "bdbffa6b185d6b0054956e9af5d6138fef3f6b2ebf8cc923f9886351d7fe482a"
+    },
+    {
+      "bytes": 1120,
+      "path": "ollama_client.py",
+      "sha256": "30a19ed6dad3a1d8caf4ac5b39a401f10e87db7e48f37ec2d26974b3074b3318"
+    },
+    {
+      "bytes": 1147,
+      "path": "schema.py",
+      "sha256": "e4fbc8b8752c56193784968afba1258ba30402517a57a0210d94828720552f88"
+    },
+    {
+      "bytes": 527,
+      "path": "scripts/checks.sh",
+      "sha256": "a9c774efd80c970e82b019d135b170ff3d020da67e6de3b53e9be44ee6a81c4c"
+    },
+    {
+      "bytes": 292,
+      "path": "scripts/install_deps.sh",
+      "sha256": "1819986413cf21bec0387ec85806e481c87923d6c36cdb592184b473c9e582bc"
+    },
+    {
+      "bytes": 88,
+      "path": "scripts/run.sh",
+      "sha256": "0e6d5f13d99ec532062fb11001fbc0282f6cf1e05fc42a0bad7e0327b6944b2f"
+    },
+    {
+      "bytes": 623,
+      "path": "tts.py",
+      "sha256": "aa39cd546e4faa22a99a215c32c26e3be22a82803bcd49261e5c84d3376a6b1c"
+    }
+  ],
+  "generated_utc": "2026-02-26T07:51:21.116518+00:00"
+}
